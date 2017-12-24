@@ -10,8 +10,8 @@
 | ✔ | v0.13 | 2017-09-22 | [修复JS日志问题](https://github.com/baidu/openrasp/releases/tag/v0.13) |
 | ✔ | v0.20 | 2017-10-26 | [性能提升与零规则漏洞检测](https://github.com/baidu/openrasp/releases/tag/v0.20) |
 | ✔ | v0.21 | 2017-12-06 | [数据安全与拖库检测](https://github.com/baidu/openrasp/releases/tag/v0.21) |
-| 🚀 | v0.22 | 待定 | v0.22 - 原生插件支持，性能提升与SSRF检测 |
-| - | v0.23 | 待定 | v0.23 - 资产弱点识别与预编译SQL支持 |
+| 🚀 | v0.22 | 待定 | 原生插件支持，性能提升与SSRF检测 |
+| - | v0.23 | 待定 | 资产弱点识别与预编译SQL支持 |
 | - | 1.0.0 RC1 | 待定 | 私有云 - 单机控制台，可支持50w在线主机 |
 | - | 1.0.0 RC2 | 待定 | [大规模CVE漏洞覆盖率测试](https://rasp.baidu.com/doc/usage/cve.html) |
 

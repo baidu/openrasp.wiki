@@ -8,15 +8,18 @@
 | ✔ | v0.11 | 2017-09-13 | [修复struts hook点问题](https://github.com/baidu/openrasp/releases/tag/v0.11) |
 | ✔ | v0.12 | 2017-09-14 | [增加反射调用监控](https://github.com/baidu/openrasp/releases/tag/v0.12) |
 | ✔ | v0.13 | 2017-09-22 | [修复JS日志问题](https://github.com/baidu/openrasp/releases/tag/v0.13) |
-| ✔ | v0.20 | 2017-10-26 | [性能提升，零规则漏洞检测](https://github.com/baidu/openrasp/releases/tag/v0.20) |
+| ✔ | v0.20 | 2017-10-26 | [性能提升与零规则漏洞检测](https://github.com/baidu/openrasp/releases/tag/v0.20) |
 | ✔ | v0.21 | 2017-12-06 | [数据安全与拖库检测](https://github.com/baidu/openrasp/releases/tag/v0.21) |
-| 🚀 | v0.22 | 待定 | v0.22 - 原生插件支持，性能提升，SSRF检测|
+| 🚀 | v0.22 | 待定 | v0.22 - 原生插件支持，性能提升与SSRF检测 |
+| - | v0.23 | 待定 | v0.23 - 资产弱点识别与预编译SQL支持 |
+| - | 1.0.0 RC1 | 待定 | 单机控制台支持 |
 
 ### PHP 版本
 
 | 状态 | 里程碑 | 发布时间 | 发版纪要 |
 | :--- | :--- | :--- | :--- |
 | 🚀 | v0.30 | 预计2018.02发布 | v0.30 - PHP 5.X 支持 |
+| - | 1.0.0 RC1 | 待定 | 单机控制台支持 |
 
 ### 语言支持计划
 

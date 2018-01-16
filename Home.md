@@ -12,8 +12,9 @@
 | ✔ | v0.21 | 2017-12-06 | [数据安全与拖库检测](https://github.com/baidu/openrasp/releases/tag/v0.21) |
 | 🚀 | v0.22 | 待定 | 原生插件支持，性能提升与SSRF检测 |
 | - | v0.23 | 待定 | 资产弱点识别与预编译SQL支持 |
-| - | 1.0.0 RC1 | 待定 | 私有云 - 单机控制台，可支持50w在线主机 |
-| - | 1.0.0 RC2 | 待定 | [大规模CVE漏洞覆盖率测试](https://rasp.baidu.com/doc/usage/cve.html) |
+| - | 1.0.0 RC1 | 待定 | 支持不重启安装、支持动态hook点开关 |
+| - | 1.0.0 RC2 | 待定 | 私有云 - 单机控制台，可支持50w在线主机 |
+| - | 1.0.0 RC3 | 待定 | [大规模CVE漏洞覆盖率测试](https://rasp.baidu.com/doc/usage/cve.html) |
 | - | 1.0.0 正式版 | 待定 | 暂无发版介绍 |
 
 ### PHP 版本

@@ -12,6 +12,7 @@
 | ✔ | v0.21 | 2017-12-06 | [数据安全与拖库检测](https://github.com/baidu/openrasp/releases/tag/v0.21) |
 | ✔  | v0.22 | 2018-01-17 | [原生插件支持，性能提升与SSRF检测](https://github.com/baidu/openrasp/releases/tag/v0.22) |
 | ✔  | v0.23 | 2018-01-23 | [解决 reflection hook 点性能问题](https://github.com/baidu/openrasp/releases/tag/v0.23) |
+| ✔  | v0.24 | 2018-02-02 | [解决 JBoss 4.0.X 安装问题](https://github.com/baidu/openrasp/releases/tag/v0.24) |
 | - | v0.31 | 待定 | 业务安全、Resin服务器支持 |
 | - | 1.0.0 RC1 | 待定 | 支持不重启安装、支持动态hook点开关 |
 | - | 1.0.0 RC2 | 待定 | 私有云 - 单机控制台，可支持50w在线主机 |

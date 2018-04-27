@@ -11,8 +11,8 @@
 | ✔  | v0.22 | 2018-01-17 | [原生插件支持，性能提升与SSRF检测](https://github.com/baidu/openrasp/releases/tag/v0.22) |
 | ✔  | v0.23 | 2018-01-23 | [解决 reflection hook 点性能问题](https://github.com/baidu/openrasp/releases/tag/v0.23) |
 | ✔  | v0.24 | 2018-02-02 | [解决 JBoss 4.0.X 安装问题](https://github.com/baidu/openrasp/releases/tag/v0.24) |
-| 🚀 | v0.30 | 2018-04-26 | 支持 PHP 5.3-5.6 版本 |
-| - | v0.31 | 待定 | 支持 Resin 服务器、解决 JDK 高版本兼容问题 |
+| ✔ | v0.30 | 2018-04-27 | 支持 PHP 5.3-5.6 版本 |
+| 🚀 | v0.31 | 待定 | 支持 Resin 服务器、解决 JDK 高版本兼容问题 |
 | - | v0.32 | 待定 | 支持 JBoss 基线检查、支持日志配置热更新 |
 | - | v0.33 | 待定 | 支持 Weblogic、业务安全 |
 | - | v0.40 | 待定 | 支持 PHP 7.X 版本 |

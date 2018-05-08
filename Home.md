@@ -1,6 +1,6 @@
-**NB:** Most of [our documents](https://rasp.baidu.com/doc/) are in mandarins for now. The translation job is already in progress, just sit tight and wait.
+**NB:** Most of [our documents](https://rasp.baidu.com/doc/) are in mandarins for now. The english translation job is already in progress, just sit tight and wait.
 
-Here's a few quick links to start with:
+Here's a few completed ones:
 
 * [Installation](https://github.com/baidu/openrasp/wiki/Installation)
 * [Configurations](https://github.com/baidu/openrasp/wiki/Configurations)

@@ -17,7 +17,7 @@ debug.level | Debug output level | 0
 
 Item | Description | Default 
 :---- | :--- | :---
-openrasp.block_url | Redirect to this page when an attack is blocked | https://rasp.baidu.com/blocked/
+openrasp.block_url | Redirect to this page when an attack is blocked | [rasp.baidu.com](https://rasp.baidu.com/blocked/)
 openrasp.block_status_code | HTTP response code for blocked requests | 302
 openrasp.hooks_ignore | Comma separated list of disabled hook points | (Empty)
 openrasp.log_maxburst | Maximum logs per second | 1000

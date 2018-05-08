@@ -1,10 +1,10 @@
 ### Downloading a releases
 
-Please refer to [Github releases page](https://github.com/baidu/openrasp/releases) and grab the appropriate package. 
+Please refer to [Github Releases](https://github.com/baidu/openrasp/releases) and grab the appropriate package. 
 
 ### Tomcat & JBoss
 
-Extract the archive and execute the following commands in terminal
+Extract the archive and execute the following commands in terminal:
 
 ```
 java -jar rasp-2018-*/RaspInstall.jar /path/to/app_home
@@ -27,6 +27,4 @@ Extract the archive and execute the following commands:
 ```
 php rasp-php-20180320/install.php -d /opt/rasp
 ```
-
-The auto installer for PHP servers should work in most cases. Please submit a ISSUE if it fails. 
 

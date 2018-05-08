@@ -19,13 +19,13 @@ Item | Description | Default
 :---- | :--- | :---
 openrasp.block_url | Redirect to this page when an attack is blocked | https://rasp.baidu.com/blocked/
 openrasp.block_status_code | HTTP response code for blocked requests | 302
-openrasp.hooks_ignore | Comma separated list of disabled hook points | (空)
+openrasp.hooks_ignore | Comma separated list of disabled hook points | (Empty)
 openrasp.log_maxburst | Maximum logs per second | 1000
 openrasp.root_dir | OpenRASP installation path | (空)
-openrasp.enforce_policy | 当服务器不满足安全配置规范，<br>是否禁止服务器启动 | Off
-openrasp.slowquery_min_rows | 当SQL查询结果行数大于或等于该值，<br>则认为是慢查询 | 500
+openrasp.enforce_policy | Whether to block server from starting when a security baseline is violated | Off
+openrasp.slowquery_min_rows | SQL slow query threashold | 500
 openrasp.syslog_facility | Set syslog facility | 16
-openrasp.syslog_server_address | Set syslog server address | (空)
+openrasp.syslog_server_address | Set syslog server address | (Empty)
 openrasp.syslog_alarm_enable | Whether to enable syslog alarming | Off
 openrasp.syslog_connection_timeout | Syslog server connection timeout (ms) | 50
 openrasp.syslog_read_timeout | Syslog server read timeout (ms) | 10

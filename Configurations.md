@@ -29,7 +29,6 @@ openrasp.syslog_server_address | Set syslog server address | (Empty)
 openrasp.syslog_alarm_enable | Whether to enable syslog alarming | Off
 openrasp.syslog_connection_timeout | Syslog server connection timeout (ms) | 50
 openrasp.syslog_read_timeout | Syslog server read timeout (ms) | 10
-openrasp.syslog_connection_retry_interval | Syslog connection retry interval on failure | 300
 openrasp.timeout_ms | Javascript plugin timeout in ms | 100
 openrasp.locale | i18n support | (Empty)
 openrasp.log_maxstack | Maximum size of application stack in alarm logs | 10

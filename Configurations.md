@@ -26,7 +26,7 @@ openrasp.block_status_code | HTTP response code for blocked requests | 302
 openrasp.hooks_ignore | List of disabled hook points, comma separated | (Empty)
 openrasp.log_maxburst | Maximum logs per second | 1000
 openrasp.root_dir | OpenRASP installation path - required | (Empty)
-openrasp.enforce_policy | Prevent the server from starting when a security baseline is violated | Off
+openrasp.enforce_policy | Prevent the server from starting if security baseline is violated | Off
 openrasp.slowquery_min_rows | SQL slow query threashold | 500
 openrasp.syslog_facility | Set syslog facility | 16
 openrasp.syslog_server_address | Set syslog server address | (Empty)

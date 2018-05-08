@@ -1,6 +1,6 @@
 ### Java servers
 
-Please make all modifications to `<app_home>/rasp/conf/rasp.properties`. Changes take effect immediately, except for the `hooks.ignore` item.
+Please make all modifications to `<app_home>/rasp/conf/rasp.properties`. Changes take effect immediately, except for the `hooks.ignore` item (that requires a restart).
 
 Item | Description | Default 
 :---- | :--- | :---
@@ -15,7 +15,9 @@ ognl.expression.minlength | Minimum length of OGNL expression required for plugi
 sql.slowquery.min_rows | SQL slow query threashold | 500
 debug.level | Debug output level | 0
 
-## PHP servers - INI entries
+## PHP servers
+
+Unlike Java servers, all items are stored in standard PHP INI entries. So please reload or restart PHP servers to take effect. 
 
 Item | Description | Default 
 :---- | :--- | :---

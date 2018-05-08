@@ -1,4 +1,4 @@
-**NB:** Most of [our documents](https://rasp.baidu.com/doc/) are in mandarins for now. The english translation job is already in progress, just sit tight and wait.
+**NB:** Most of [our documents](https://rasp.baidu.com/doc/) are in mandarins for now. The english translation job is in progress and will be available along with the 1.0 version, just sit tight and wait.
 
 Here's a few completed ones:
 

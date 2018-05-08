@@ -17,7 +17,7 @@ debug.level | Debug output level | 0
 
 ## PHP servers
 
-Unlike Java servers, all items are stored in standard PHP INI entries. So please reload or restart PHP servers to take effect. 
+Unlike Java servers, all items are stored in standard PHP INI entries. Reload or restart PHP servers to take effect. 
 
 Item | Description | Default 
 :---- | :--- | :---

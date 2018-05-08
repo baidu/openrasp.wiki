@@ -12,10 +12,12 @@ The automatic installer should work under most cases, please submit a ISSUE if i
 
 ### Jetty, SpringBoot or other Java servers
 
-Extract the archive and move the `rasp-2018-XXXX/rasp` folder somewhere you like, e.g `/opt/spring-boot/rasp`. Then modify your startup parameters like the following:
+Extract the archive and move the `rasp-2018-XXXX/rasp` folder somewhere you like, e.g `/opt/spring-boot/rasp`. Then adjust your startup parameters like the following:
 
 ```
-java -javaagent:"/opt/spring-boot/rasp/rasp.jar" -Dlog4j.rasp.configuration="file:///opt/spring-boot/rasp/conf/rasp-log4j.xml" -jar springboot.jar
+java -javaagent:"/opt/spring-boot/rasp/rasp.jar" \
+  -Dlog4j.rasp.configuration="file:///opt/spring-boot/rasp/conf/rasp-log4j.xml" \
+  -jar springboot.jar
 ```
 
 ### PHP application servers

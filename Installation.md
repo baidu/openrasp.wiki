@@ -2,7 +2,7 @@ Please refer to [Github Releases](https://github.com/baidu/openrasp/releases) an
 
 ### Tomcat, JBoss or Resin
 
-Please extract the archive and execute the following command in terminal:
+Extract the archive and execute the following command in terminal:
 
 ```
 java -jar rasp-2018-*/RaspInstall.jar /path/to/app_home

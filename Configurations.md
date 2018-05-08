@@ -3,9 +3,9 @@
 Item | Description | Default 
 :---- | :--- | :---
 plugin.timeout.millis | Javascript plugin timeout in ms | 100
-body.maxbytes | Read at most these bytes  | 4 x 1024 (4KB)
+body.maxbytes | Read at most these bytes  | 4 x 1024 = 4KB
 hooks.ignore | Comma separated list of disabled hook points | (Empty)
-block.url | Redirect to this page when an attack is blocked | https://rasp.baidu.com/blocked
+block.url | Redirect to this page when an attack is blocked | [rasp.baidu.com](https://rasp.baidu.com/blocked)
 block.status_code | HTTP response code for blocked requests | 302
 log.maxstack | Maximum size of application stack in alarm logs | 10
 security.enforce_policy | Whether to block server from starting when a security baseline is violated |false

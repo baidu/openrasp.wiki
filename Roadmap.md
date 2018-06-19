@@ -13,9 +13,9 @@
 | ✔  | v0.24 | 2018-02-02 | [解决 JBoss 4.0.X 安装问题](https://github.com/baidu/openrasp/releases/tag/v0.24) |
 | ✔ | v0.30 | 2018-04-27 | [支持 PHP 5.3-5.6 版本](https://github.com/baidu/openrasp/releases/tag/v0.30) |
 | ✔ | v0.31 | 2018-05-22 | [支持 Resin 服务器、解决 JDK 高版本兼容问题](https://github.com/baidu/openrasp/releases/tag/v0.31) |
-| 🚀 | v0.32 | 待定 | 支持 JBoss 基线检查、支持日志配置热更新 |
-| - | v0.33 | 待定 | 支持 Weblogic、业务安全 |
-| - | v0.40 | 待定 | 支持 PHP 7.X 版本 |
+| 🚀 | v0.40 | 待定 | 支持 PHP 7.X 版本 |
+| - | v0.41 | 待定 | 支持 JBoss 基线检查、支持日志配置热更新 |
+| - | v0.42 | 待定 | 支持 Weblogic、业务安全 |
 | - | 1.0.0 RC1 | 待定 | Java 版本支持不重启安装 |
 | - | 1.0.0 RC2 | 待定 | 私有云 - 控制台支持 |
 | - | 1.0.0 RC3 | 待定 | [大规模CVE漏洞覆盖率测试](https://rasp.baidu.com/doc/usage/cve.html) |
@@ -27,7 +27,7 @@
 | :--- | :--- | :--- |
 | ✔ | Java | 2017-08-18 |
 | ✔ | PHP 5.X  | 2018-04-27 |
-| 🚀 | PHP 7.X | 调研中 |
+| 🚀 | PHP 7.X | 预计7月底 |
 | - | NodeJS | 完成技术预研 |
 | - | Python | 待定 |
 | - | Golang | 待定 |

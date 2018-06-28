@@ -5,7 +5,7 @@ Please refer to [Github Releases](https://github.com/baidu/openrasp/releases) an
 Extract the archive and execute the following command in terminal:
 
 ```
-java -jar rasp-2018-*/RaspInstall.jar /path/to/app_home
+java -jar rasp-2018-*/RaspInstall.jar -instasll /path/to/app_home
 ```
 
 The automatic installer should work under most cases, please submit a ISSUE if it doesn't.

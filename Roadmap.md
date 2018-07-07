@@ -1,3 +1,7 @@
+## 中文里程碑
+
+* [Roadmap-zh_CN](https://github.com/baidu/openrasp/wiki/Roadmap-zh_CN)
+
 ## Roadmap
 
 | Status | Version | Release date | Detail |

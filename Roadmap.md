@@ -6,7 +6,7 @@
 | ✔ | v0.11 | 2017-09-13 | [Add hooks for struts](https://github.com/baidu/openrasp/releases/tag/v0.11) |
 | ✔ | v0.12 | 2017-09-14 | [Add hooks for reflected calls](https://github.com/baidu/openrasp/releases/tag/v0.12) |
 | ✔ | v0.13 | 2017-09-22 | [More detailed Javascript plugin logs](https://github.com/baidu/openrasp/releases/tag/v0.13) |
-| ✔ | v0.20 | 2017-10-26 | [Performance enhancement and initial release of SQLi algorithm](https://github.com/baidu/openrasp/releases/tag/v0.20) |
+| ✔ | v0.20 | 2017-10-26 | [Performance and algorithm enhancements](https://github.com/baidu/openrasp/releases/tag/v0.20) |
 | ✔ | v0.21 | 2017-12-06 | [Advanced database security support](https://github.com/baidu/openrasp/releases/tag/v0.21) |
 | ✔  | v0.22 | 2018-01-17 | [Native plugin support and SSRF detections](https://github.com/baidu/openrasp/releases/tag/v0.22) |
 | ✔  | v0.23 | 2018-01-23 | [Removed hooks for reflected calls](https://github.com/baidu/openrasp/releases/tag/v0.23) |

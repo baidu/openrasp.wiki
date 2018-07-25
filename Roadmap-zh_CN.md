@@ -13,8 +13,8 @@
 | ✔  | v0.24 | 2018-02-02 | [解决 JBoss 4.0.X 安装问题](https://github.com/baidu/openrasp/releases/tag/v0.24) |
 | ✔ | v0.30 | 2018-04-27 | [支持 PHP 5.3-5.6 版本](https://github.com/baidu/openrasp/releases/tag/v0.30) |
 | ✔ | v0.31 | 2018-05-22 | [支持 Resin 服务器、解决 JDK 高版本兼容问题](https://github.com/baidu/openrasp/releases/tag/v0.31) |
-| 🚀 | v0.40 | 2018-07-30 | 支持 PHP 7.X 版本 |
-| - | v0.41 | 待定 | 支持 JBoss 基线检查 |
+| ✔ | v0.40 | 2018-07-25 | 支持 PHP 7.X 版本 |
+| 🚀 | v0.41 | 待定 | 支持 JBoss 基线检查 |
 | - | v0.50 | 待定 | 支持 Undertow（JBoss 7+) |
 | - | v0.60 | 待定 | 支持 IBM Websphere |
 | - | v0.70 | 待定 | 支持 Weblogic、业务安全 |
@@ -29,7 +29,7 @@
 | :--- | :--- | :--- |
 | ✔ | Java | 2017-08-18 |
 | ✔ | PHP 5.X  | 2018-04-27 |
-| 🚀 | PHP 7.X | 2018-07-30 |
+| ✔ | PHP 7.X | 2018-07-30 |
 | - | NodeJS | 完成技术预研 |
 | - | Python | 待定 |
 | - | Golang | 待定 |

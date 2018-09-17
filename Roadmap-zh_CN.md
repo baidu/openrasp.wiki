@@ -17,11 +17,11 @@
 | ✔ | v0.41 | 待定 | 支持 JBoss 基线检查 |
 | 🚀 | v0.50 | 待定 | 支持 IBM Websphere |
 | 🚀 | v0.60 | 待定 | 支持 Weblogic、业务安全 |
-| - | v0.70 | 待定 | 支持 Undertow（JBoss 7+) |
 | 🚀 | 1.0.0 RC1 | 待定 | 私有云 - 控制台支持 |
 | - | 1.0.0 RC2 | 待定 | Java 版本支持不重启安装 |
 | - | 1.0.0 RC3 | 待定 | [大规模CVE漏洞覆盖率测试](https://rasp.baidu.com/doc/usage/cve.html) |
 | - | 1.0.0 正式版 | 待定 | 暂无发版介绍 |
+| - | 1.1.0 | 待定 | 支持 Undertow（JBoss 7+) |
 
 ### 语言支持计划
 

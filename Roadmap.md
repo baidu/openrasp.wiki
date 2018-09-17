@@ -4,6 +4,8 @@
 
 ## Roadmap
 
+TBD = To be decided
+
 | Status | Version | Release date | Detail |
 | :--- | :--- | :--- | :--- |
 | ✔ | v0.10 | 2017-08-18 | [Initial release](https://github.com/baidu/openrasp/releases/tag/v0.10) |
@@ -24,7 +26,7 @@
 | 🚀 | 1.0.0 RC1 | TBD | Add a web control panel and basic management APIs |
 | - | 1.0.0 RC2 | TBD | Add basic JVM ATTACH support |
 | - | 1.0.0 RC3 | TBD | [Massive CVE exploit coverage tests](https://rasp.baidu.com/doc/usage/cve.html) |
-| - | 1.0.0 Final | TBD | Add basic english language support |
+| - | 1.0.0 Final | TBD | Add complete english language support |
 | - | 1.1.0 | TBD | Add support of Undertow（JBoss 7+) |
 
 ### Language

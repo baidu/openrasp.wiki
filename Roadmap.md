@@ -21,11 +21,13 @@
 | ✔ | v0.41 | TBD | More security baseline for JBoss |
 | 🚀 | v0.50 | TBD | Add support of IBM Websphere |
 | 🚀 | v0.60 | TBD | Add support of Weblogic |
-| - | v0.70 | TBD | Add support of Undertow（JBoss 7+) |
 | 🚀 | 1.0.0 RC1 | TBD | Add a web control panel and basic management APIs |
 | - | 1.0.0 RC2 | TBD | Add basic JVM ATTACH support |
 | - | 1.0.0 RC3 | TBD | [Massive CVE exploit coverage tests](https://rasp.baidu.com/doc/usage/cve.html) |
 | - | 1.0.0 Final | TBD | Add basic english language support |
+| - | 1.1.0 | TBD | Add support of Undertow（JBoss 7+) |
+| - | 2.0 | TBD | Add support of NodeJS |
+| - | 3.0 | TBD | Add support of Python |
 
 ### Language
 

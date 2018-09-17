@@ -18,7 +18,7 @@
 | ✔ | v0.30 | 2018-04-27 | [Add support of PHP 5.3-5.6](https://github.com/baidu/openrasp/releases/tag/v0.30) |
 | ✔ | v0.31 | 2018-05-22 | [Add support of Resin server](https://github.com/baidu/openrasp/releases/tag/v0.31) |
 | ✔ | v0.40 | 2018-07-25 | [Add support of PHP 7.X](https://github.com/baidu/openrasp/releases/tag/v0.40) |
-| ✔ | v0.41 | 2018-09-17 | More security baseline for JBoss |
+| ✔ | v0.41 | 2018-09-17 | [More security baseline for JBoss](https://github.com/baidu/openrasp/releases/tag/v0.41) |
 | 🚀 | v0.50 | TBD | Add support of IBM Websphere |
 | 🚀 | v0.60 | TBD | Add support of Weblogic |
 | 🚀 | 1.0.0 RC1 | TBD | Add a web control panel and basic management APIs |

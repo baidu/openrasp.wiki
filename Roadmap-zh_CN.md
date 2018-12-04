@@ -16,7 +16,7 @@
 | ✔ | v0.40 | 2018-07-25 | [支持 PHP 7.X 版本](https://github.com/baidu/openrasp/releases/tag/v0.40) |
 | ✔ | v0.41 | 2018-09-17 | [支持 JBoss 基线检查](https://github.com/baidu/openrasp/releases/tag/v0.41) |
 | ✔ | v0.42 | 2018-09-26 | [修复 Tomcat ParameterMap 不可修改的 bug](https://github.com/baidu/openrasp/releases/tag/v0.42) |
-| ✔ | v0.50 | 2018-10-29 | 支持 IBM Websphere |
+| ✔ | v0.50 | 2018-10-29 | [支持 IBM Websphere](https://github.com/baidu/openrasp/releases/tag/v0.50) |
 | 🚀 | 1.0.0 RC1 | 待定 | 私有云 - 控制台支持 |
 | - | 1.0.0 RC2 | 待定 | Java 版本支持不重启安装 |
 | - | 1.0.0 正式版 | 待定 | [大规模CVE漏洞覆盖率测试](https://rasp.baidu.com/doc/usage/cve.html) |

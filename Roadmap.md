@@ -23,10 +23,8 @@ TBD = To be decided
 | ✔ | v0.41 | 2018-09-17 | [More security baseline for JBoss](https://github.com/baidu/openrasp/releases/tag/v0.41) |
 | ✔ | v0.42 | 2018-09-26 | [Fix locked ParameterMap error in Tomcat](https://github.com/baidu/openrasp/releases/tag/v0.42) |
 | ✔ | v0.50 | 2018-10-29 | [Add support of IBM Websphere](https://github.com/baidu/openrasp/releases/tag/v0.50) |
-| 🚀 | 1.0.0 RC1 | TBD | Add a web control panel and basic management APIs |
-| - | 1.0.0 RC2 | TBD | Add basic JVM ATTACH support |
-| - | 1.0.0 RC3 | TBD | [Massive CVE exploit coverage tests](https://rasp.baidu.com/doc/usage/cve.html) |
-| - | 1.0.0 Final | TBD | Add complete english language support |
+| ✔ | v1.0.0 RC1 | 2019-01-04 | [Add a web control panel and basic management APIs](https://github.com/baidu/openrasp/releases/tag/v1.0.0-RC1) |
+| 🚀 | 1.0.0 Final | TBD | Weblogic support, PHP 7.3 support and other improvements |
 | - | 1.1.0 | TBD | Add support of Weblogic |
 | - | 1.2.0 | TBD | Add support of Undertow（JBoss 7+) |
 

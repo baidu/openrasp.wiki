@@ -18,8 +18,9 @@
 | ✔ | v0.42 | 2018-09-26 | [修复 Tomcat ParameterMap 不可修改的 bug](https://github.com/baidu/openrasp/releases/tag/v0.42) |
 | ✔ | v0.50 | 2018-10-29 | [支持 IBM Websphere](https://github.com/baidu/openrasp/releases/tag/v0.50) |
 | ✔ | 1.0.0 RC1 | 2019-01-03 | [支持远程管理](https://github.com/baidu/openrasp/releases/tag/v1.0.0-RC1) |
-| 🚀 | 1.0.0 正式版 | 待定 | Weblogic 支持、PHP 7.3 支持，其他改进 |
-| - | 1.1.0 | 待定 | 支持 Undertow（JBoss 7+) |
+| ✔ | 1.0 正式版 | 2019-04-15 | [Weblogic 支持、Undertow 支持、PHP 7.3 支持，其他改进](ttps://github.com/baidu/openrasp/releases/tag/v1.0.) |
+| 🚀 | 1.1 | 待定 | 升级v8，优化PHP内存占用 |
+| - | 1.2 | 待定 | DevSecOps 解决方案简易版 |
 
 ### 语言支持计划
 

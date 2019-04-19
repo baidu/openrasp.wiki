@@ -24,8 +24,9 @@ TBD = To be decided
 | ✔ | v0.42 | 2018-09-26 | [Fix locked ParameterMap error in Tomcat](https://github.com/baidu/openrasp/releases/tag/v0.42) |
 | ✔ | v0.50 | 2018-10-29 | [Add support of IBM Websphere](https://github.com/baidu/openrasp/releases/tag/v0.50) |
 | ✔ | v1.0.0 RC1 | 2019-01-04 | [Add a web control panel and basic management APIs](https://github.com/baidu/openrasp/releases/tag/v1.0.0-RC1) |
-| 🚀 | 1.0.0 Final | TBD | Weblogic/PHP 7.3/JBoss 7 support |
-| - | 1.1.0 | TBD | Add support of Golang |
+| ✔ | 1.0 Final | TBD | [Weblogic/PHP 7.3/JBoss 6-8/Undertow support](https://github.com/baidu/openrasp/releases/tag/v1.0) |
+| 🚀 | 1.1 | TBD | Upgrade V8, reduce PHP worker memory usage |
+| - | 1.2 | TBD | "Simplified" DevSecOps solution |
 
 ### Language
 

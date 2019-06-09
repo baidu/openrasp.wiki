@@ -36,7 +36,10 @@ In the example above,
    * `params`: checkpoint parameters, complete SQL query, filename to read, ...
    * `context`: current HTTP request parameters, headers, url, ... 
 2. We logged the SQL query to `rasp/logs/plugin.log`
-3. We didn't block the request in the callback
+3. We didn't block the request in the callback. Supported actions are:
+   * `block`: block and redirect the request
+   * `log`: log the request and let it go
+   * `ignore`: ignore the request and don't log it
 
 ### Available checkpoints and parameters
 

@@ -62,7 +62,6 @@ params = {
 }
 ```
 
-
 Writing files
 
 ```
@@ -74,4 +73,113 @@ params = {
         ...
     ]
 }
+```
+
+Including files
+
+```
+# Java 示例
+type   = include,
+params = {
+    url:      "file:///etc/passwd",
+    function: "jstl_import",
+    realpath: "/etc/passwd"
+}
+
+# PHP 示例
+type   = include,
+params = {
+    url:      "/home/webroot/footer/../../../../../../../../../etc/passwd",
+    function: "require_once",
+    realpath: "/etc/passwd"
+}
+```
+
+WebDAV requests (Java only)
+
+```
+type   = webdav,
+params = {
+    "source": "/home/rsync/apache-tomcat-7.0.78/webapps/webdav/1.txt",
+    "dest":   "/home/rsync/apache-tomcat-7.0.78/webapps/webdav/1.jsp"
+}
+```
+
+File uploading
+
+```
+type   = fileUpload
+params = {
+    "name": "file",
+    "filename": "a.jsp",
+    "content":  "<% ... %>"
+}
+```
+
+Renaming files
+
+```
+type   = rename,
+params = {
+    "source": "/var/www/html/uploads/hello.txt",
+    "dest":   "/var/www/html/uploads/hello.php"
+}
+```
+
+Command execution
+
+```
+type   = command,
+params = {
+    "stack":   [
+        "java.lang.ProcessBuilder.start",
+        "sun.reflect.NativeMethodAccessorImpl.invoke0",
+        "sun.reflect.NativeMethodAccessorImpl.invoke",
+        "sun.reflect.DelegatingMethodAccessorImpl.invoke",
+        ...
+    ]
+    "command": "/bin/sh -c 'whoami; ls; '"
+}
+```
+
+Loading XML entities
+
+```
+type   = xxe
+params = {
+    "entity": "file:///etc/passwd"
+}
+```
+
+OGNL execution
+
+```
+type   = ognl
+params = {
+    "expression": "_memberAccess"
+}
+```
+
+Deserialization
+
+```
+type   = deserialization
+params = {
+    "clazz": "InvokerTransformer"
+}
+```
+
+HTTP request
+
+```
+type   = ssrf
+params = {
+    "url":      "http://0x7f.0x0.0x0.0x1:8080/v1/api/get",
+    "hostname": "0x7f.0x0.0x0.0x1"                          
+    "ip":       ["1.1.1.1", "2.2.2.2"]                      
+    "port":     "8080",                                     
+    "function": "commons_http_client"
+}
+```
+
 

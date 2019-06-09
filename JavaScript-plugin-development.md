@@ -1,6 +1,6 @@
-Most of our detection algorithm are implemented in our JavaScript plugin system, and it runs seamlessly on all supported platforms. A plugin method is called when a specific checkpoint is triggered in the agent, e.g SQL query, file read or write.
+Most of our detection algorithm are implemented in JavaScript plugin system, and it runs seamlessly on all supported platforms. A plugin method is called when a specific checkpoint is triggered in the agent, e.g SQL query, file read or write.
 
-A plugin should be installed in the following directory:
+A plugin should be placed in the following directory:
 
 * Java agents: <app_home>/rasp/plugins
 * PHP agents: <openrasp_rootdir>/rasp/plugins

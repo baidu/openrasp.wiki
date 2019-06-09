@@ -1,4 +1,5 @@
 * [Home](https://github.com/baidu/openrasp/wiki)
 * [Installation](https://github.com/baidu/openrasp/wiki/Installation)
 * [Configurations](https://github.com/baidu/openrasp/wiki/Configurations)
+* [JavaScript plugin system](https://github.com/baidu/openrasp/wiki/JavaScript-plugin-development)
 * [Roadmap](https://github.com/baidu/openrasp/wiki/Roadmap)

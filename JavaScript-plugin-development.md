@@ -1,5 +1,12 @@
 Most of our detection algorithm are implemented in our JavaScript plugin system, and it runs seamlessly on all supported platforms. A plugin method is called when a specific checkpoint is triggered in the agent, e.g SQL query, file read or write.
 
+A plugin should be installed in the following directory:
+
+* Java agents: <app_home>/rasp/plugins
+* PHP agents: <openrasp_rootdir>/rasp/plugins
+
+Since directory monitoring in Java agent, we will load/unload the plugin immediately when you add/remove a plugin. Also, only files with `.js` extension is accepted.
+
 A minimized plugin looks like the following:
 
 ```
@@ -23,7 +30,15 @@ plugin.register('sql', function (params, context) {
 plugin.log('plugin-demo: plugin loaded')
 ```
 
-### Available checkpoints
+In the example above, 
+
+1. We've register a callback with `plugin.register`. The agent will pass in two parameters:
+   * `params`: checkpoint parameters, complete SQL query, filename to read, ...
+   * `context`: current HTTP request parameters, headers, url, ... 
+2. We logged the SQL query to `rasp/logs/plugin.log`
+3. We didn't block the request in the callback
+
+### Available checkpoints and parameters
 
 SQL query
 

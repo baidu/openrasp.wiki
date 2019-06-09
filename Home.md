@@ -4,6 +4,7 @@ Here's a few completed ones:
 
 * [Installation](https://github.com/baidu/openrasp/wiki/Installation)
 * [Configurations](https://github.com/baidu/openrasp/wiki/Configurations)
+* [JavaScript Plugin system](https://github.com/baidu/openrasp/wiki/JavaScript-plugin-development)
 * [Roadmap](https://github.com/baidu/openrasp/wiki/Roadmap)
    * [中文里程碑](https://github.com/baidu/openrasp/wiki/Roadmap-zh_CN)
 * [Adding new language support](https://github.com/baidu/openrasp/wiki/Adding-new-language-support)

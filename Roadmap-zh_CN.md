@@ -19,8 +19,8 @@
 | ✔ | v0.50 | 2018-10-29 | [支持 IBM Websphere](https://github.com/baidu/openrasp/releases/tag/v0.50) |
 | ✔ | 1.0.0 RC1 | 2019-01-03 | [支持远程管理](https://github.com/baidu/openrasp/releases/tag/v1.0.0-RC1) |
 | ✔ | 1.0 正式版 | 2019-04-15 | [Weblogic 支持、Undertow 支持、PHP 7.3 支持，其他改进](ttps://github.com/baidu/openrasp/releases/tag/v1.0.) |
-| ✔ | 1.1 | 待定 | [升级v8，优化PHP内存占用](https://github.com/baidu/openrasp/releases/tag/v1.1) |
-| 🚀 | 1.2 | 待定 | DevSecOps 解决方案简易版 |
+| ✔ | 1.1 | 2019-07-11 | [升级v8，优化PHP内存占用](https://github.com/baidu/openrasp/releases/tag/v1.1) |
+| ✔ | 1.2 | 2019-09-05 | DevSecOps 解决方案简易版 |
 | - | 1.3 | 待定 | 常规迭代 |
 
 ### 语言支持计划
@@ -30,9 +30,9 @@
 | ✔ | Java | 2017-08-18 |
 | ✔ | PHP 5.X  | 2018-04-27 |
 | ✔ | PHP 7.X | 2018-07-25 |
-| - | NodeJS | 完成技术预研 |
+| 🚀 | NodeJS | 开发中 |
 | - | Python | 开始技术预研 |
-| 🚀 | Golang | 开发中 |
+| 🚀 | Golang | 暂停开发 |
 | - | Ruby | 待定 |
 | - | DotNet | 待定 |
 

@@ -35,9 +35,9 @@ TBD = To be decided
 | ✔ | Java | 2017-08-18 |
 | ✔ | PHP 5.X  | 2018-04-27 |
 | ✔ | PHP 7.X | 2018-07-25 |
-| 🚀 | NodeJS | Undet development |
-| - | Python | TBD |
-| 🚀 | Golang | Under development |
-| - | Ruby | TBD |
+| 🚀 | NodeJS | Under development |
 | - | DotNet | TBD |
+| - | Python | TBD |
+| - | Golang | TBD |
+| - | Ruby | TBD |
 

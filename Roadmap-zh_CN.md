@@ -8,9 +8,9 @@
 | ✔ | v0.13 | 2017-09-22 | [修复JS日志问题](https://github.com/baidu/openrasp/releases/tag/v0.13) |
 | ✔ | v0.20 | 2017-10-26 | [性能提升与零规则漏洞检测](https://github.com/baidu/openrasp/releases/tag/v0.20) |
 | ✔ | v0.21 | 2017-12-06 | [数据安全与拖库检测](https://github.com/baidu/openrasp/releases/tag/v0.21) |
-| ✔  | v0.22 | 2018-01-17 | [原生插件支持，性能提升与SSRF检测](https://github.com/baidu/openrasp/releases/tag/v0.22) |
-| ✔  | v0.23 | 2018-01-23 | [解决 reflection hook 点性能问题](https://github.com/baidu/openrasp/releases/tag/v0.23) |
-| ✔  | v0.24 | 2018-02-02 | [解决 JBoss 4.0.X 安装问题](https://github.com/baidu/openrasp/releases/tag/v0.24) |
+| ✔ | v0.22 | 2018-01-17 | [原生插件支持，性能提升与SSRF检测](https://github.com/baidu/openrasp/releases/tag/v0.22) |
+| ✔ | v0.23 | 2018-01-23 | [解决 reflection hook 点性能问题](https://github.com/baidu/openrasp/releases/tag/v0.23) |
+| ✔ | v0.24 | 2018-02-02 | [解决 JBoss 4.0.X 安装问题](https://github.com/baidu/openrasp/releases/tag/v0.24) |
 | ✔ | v0.30 | 2018-04-27 | [支持 PHP 5.3-5.6 版本](https://github.com/baidu/openrasp/releases/tag/v0.30) |
 | ✔ | v0.31 | 2018-05-22 | [支持 Resin 服务器、解决 JDK 高版本兼容问题](https://github.com/baidu/openrasp/releases/tag/v0.31) |
 | ✔ | v0.40 | 2018-07-25 | [支持 PHP 7.X 版本](https://github.com/baidu/openrasp/releases/tag/v0.40) |
@@ -18,7 +18,7 @@
 | ✔ | v0.42 | 2018-09-26 | [修复 Tomcat ParameterMap 不可修改的 bug](https://github.com/baidu/openrasp/releases/tag/v0.42) |
 | ✔ | v0.50 | 2018-10-29 | [支持 IBM Websphere](https://github.com/baidu/openrasp/releases/tag/v0.50) |
 | ✔ | 1.0.0 RC1 | 2019-01-03 | [支持远程管理](https://github.com/baidu/openrasp/releases/tag/v1.0.0-RC1) |
-| ✔ | 1.0 正式版 | 2019-04-15 | [Weblogic 支持、Undertow 支持、PHP 7.3 支持，其他改进](ttps://github.com/baidu/openrasp/releases/tag/v1.0.) |
+| ✔ | 1.0 正式版 | 2019-04-15 | [Weblogic 支持、Undertow 支持、PHP 7.3 支持，其他改进](https://github.com/baidu/openrasp/releases/tag/v1.0) |
 | ✔ | 1.1 | 2019-07-11 | [升级v8，优化PHP内存占用](https://github.com/baidu/openrasp/releases/tag/v1.1) |
 | ✔ | 1.2.0 | 2019-09-05 | [DevSecOps 解决方案简易版](https://github.com/baidu/openrasp/releases/tag/v1.2.0) |
 | ✔ | 1.2.1 | 2019-10-29 | [熔断支持，其他优化](https://github.com/baidu/openrasp/releases/tag/v1.2.1) |

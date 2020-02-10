@@ -20,7 +20,10 @@
 | ✔ | 1.0.0 RC1 | 2019-01-03 | [支持远程管理](https://github.com/baidu/openrasp/releases/tag/v1.0.0-RC1) |
 | ✔ | 1.0 正式版 | 2019-04-15 | [Weblogic 支持、Undertow 支持、PHP 7.3 支持，其他改进](ttps://github.com/baidu/openrasp/releases/tag/v1.0.) |
 | ✔ | 1.1 | 2019-07-11 | [升级v8，优化PHP内存占用](https://github.com/baidu/openrasp/releases/tag/v1.1) |
-| ✔ | 1.2 | 2019-09-05 | DevSecOps 解决方案简易版 |
+| ✔ | 1.2.0 | 2019-09-05 | [DevSecOps 解决方案简易版](https://github.com/baidu/openrasp/releases/tag/v1.2.0) |
+| ✔ | 1.2.1 | 2019-10-29 | [熔断支持，其他优化](https://github.com/baidu/openrasp/releases/tag/v1.2.1) |
+| ✔ | 1.2.2 | 2019-11-28 | [彻底解决 v8::Abort() 问题](https://github.com/baidu/openrasp/releases/tag/v1.2.2) |
+| ✔ | 1.2.3 | 2019-12-17 | [增加 segfault 监控](https://github.com/baidu/openrasp/releases/tag/v1.2.3) |
 | - | 1.3 | 待定 | 常规迭代 |
 
 ### 语言支持计划
@@ -32,7 +35,7 @@
 | ✔ | PHP 7.X | 2018-07-25 |
 | 🚀 | NodeJS | 开发中 |
 | - | Python | 开始技术预研 |
-| 🚀 | Golang | 暂停开发 |
+| - | Golang | 待定 |
 | - | Ruby | 待定 |
 | - | DotNet | 待定 |
 
